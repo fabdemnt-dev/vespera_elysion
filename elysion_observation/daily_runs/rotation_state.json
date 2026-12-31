@@ -1,8 +1,8 @@
 {
-  "as_of_jst": "2026-11-04",
+  "as_of_jst": "2026-11-05",
   "current_operational_round": 50,
-  "latest_record": 569,
-  "next_record_candidate": 570,
+  "latest_record": 575,
+  "next_record_candidate": 576,
   "rotation_scope": "36 stable pair IDs; execution cursor independent from story-ended classification",
   "first_cycle_visited_ids": [
     11,
@@ -165,12 +165,12 @@
     }
   },
   "next_pair_ids": [
-    26,
-    27,
-    28,
-    29,
-    30,
-    31
+    32,
+    33,
+    34,
+    35,
+    36,
+    1
   ],
   "remaining_first_cycle_order": [],
   "story_continued_ids": [
@@ -221,7 +221,13 @@
     22,
     23,
     24,
-    25
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
   ],
   "current_cycle_visited_sources": {
     "2026-10-31": {
@@ -318,17 +324,29 @@
         569
       ],
       "source": "elysion_observation/daily_runs/2026-11-04.md"
+    },
+    "2026-11-05": {
+      "pair_ids": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "records": [
+        570,
+        571,
+        572,
+        573,
+        574,
+        575
+      ],
+      "source": "elysion_observation/daily_runs/2026-11-05.md"
     }
   },
-  "remaining_current_cycle_order": [
-    26,
-    27,
-    28,
-    29,
-    30,
-    31
-  ],
-  "current_cycle_complete": false,
+  "remaining_current_cycle_order": [],
+  "current_cycle_complete": true,
   "previous_cycle_visited_sources": {
     "2026-10-25": {
       "pair_ids": [
@@ -15276,7 +15294,502 @@
         ],
         "cursor_reconciled_from": "conversation_status.md and daily_runs/2026-11-03.md; prior daily source entries retained"
       }
+    },
+    {
+      "recorded_as_of_jst": "2026-11-04",
+      "reconciled_on_jst": "2026-12-31",
+      "reason": "Prior cursor preserved before appending recovered six pairs; no new generation. Earlier historical_cursor_snapshots retained unchanged in enclosing array; no recursive duplicate.",
+      "snapshot": {
+        "as_of_jst": "2026-11-04",
+        "current_operational_round": 50,
+        "latest_record": 569,
+        "next_record_candidate": 570,
+        "rotation_scope": "36 stable pair IDs; execution cursor independent from story-ended classification",
+        "first_cycle_visited_ids": [
+          11,
+          32,
+          33,
+          34,
+          35,
+          36,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "visited_sources": {
+          "2026-10-02": {
+            "pair_ids": [
+              11,
+              32
+            ],
+            "records": [
+              396,
+              397
+            ]
+          },
+          "2026-10-03": {
+            "pair_ids": [
+              33,
+              34
+            ],
+            "records": [
+              398,
+              399
+            ]
+          },
+          "2026-10-04": {
+            "pair_ids": [
+              35,
+              36,
+              1,
+              2,
+              3,
+              4
+            ],
+            "records": [
+              400,
+              401,
+              402,
+              403,
+              404,
+              405
+            ]
+          },
+          "2026-10-05": {
+            "pair_ids": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "records": [
+              406,
+              407,
+              408,
+              409,
+              410,
+              411
+            ]
+          },
+          "2026-10-06": {
+            "pair_ids": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "records": [
+              412,
+              413,
+              414,
+              415,
+              416,
+              417
+            ]
+          },
+          "2026-10-07": {
+            "pair_ids": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "records": [
+              418,
+              419,
+              420,
+              421,
+              422,
+              423
+            ]
+          },
+          "2026-10-09": {
+            "pair_ids": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "records": [
+              424,
+              425,
+              426,
+              427,
+              428,
+              429
+            ]
+          },
+          "2026-10-12": {
+            "pair_ids": [
+              30,
+              31
+            ],
+            "records": [
+              430,
+              431
+            ]
+          }
+        },
+        "next_pair_ids": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "remaining_first_cycle_order": [],
+        "story_continued_ids": [
+          2,
+          11,
+          12,
+          15,
+          21,
+          32
+        ],
+        "story_ended_count": 30,
+        "system_ended_flags": "not exposed",
+        "same_day_completed": true,
+        "max_pairs_per_run": 6,
+        "turns_per_pair": 4,
+        "first_cycle_remainder_only": false,
+        "pace_evaluation": "6組各4ターンは暫定運用。今回の具体的展開・別れの反復・保存確認の所要は日次記録で区別し、最適とは断定しない。組数・ターン数の変更は本人と相談する。",
+        "first_cycle_complete": true,
+        "stopped_after_first_cycle": false,
+        "current_cycle": 5,
+        "current_cycle_visited_ids": [
+          32,
+          33,
+          34,
+          35,
+          36,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "current_cycle_visited_sources": {
+          "2026-10-31": {
+            "pair_ids": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              1
+            ],
+            "records": [
+              540,
+              541,
+              542,
+              543,
+              544,
+              545
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-31.md"
+          },
+          "2026-11-01": {
+            "pair_ids": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "records": [
+              546,
+              547,
+              548,
+              549,
+              550,
+              551
+            ],
+            "source": "elysion_observation/daily_runs/2026-11-01.md"
+          },
+          "2026-11-02": {
+            "pair_ids": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "records": [
+              552,
+              553,
+              554,
+              555,
+              556,
+              557
+            ],
+            "source": "elysion_observation/daily_runs/2026-11-02.md"
+          },
+          "2026-11-03": {
+            "pair_ids": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "records": [
+              558,
+              559,
+              560,
+              561,
+              562,
+              563
+            ],
+            "source": "elysion_observation/daily_runs/2026-11-03.md"
+          },
+          "2026-11-04": {
+            "pair_ids": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "records": [
+              564,
+              565,
+              566,
+              567,
+              568,
+              569
+            ],
+            "source": "elysion_observation/daily_runs/2026-11-04.md"
+          }
+        },
+        "remaining_current_cycle_order": [
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "current_cycle_complete": false,
+        "previous_cycle_visited_sources": {
+          "2026-10-25": {
+            "pair_ids": [
+              32,
+              33,
+              34,
+              35,
+              36,
+              1
+            ],
+            "records": [
+              504,
+              505,
+              506,
+              507,
+              508,
+              509
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-25.md"
+          },
+          "2026-10-26": {
+            "pair_ids": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "records": [
+              510,
+              511,
+              512,
+              513,
+              514,
+              515
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-26.md"
+          },
+          "2026-10-27": {
+            "pair_ids": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "records": [
+              516,
+              517,
+              518,
+              519,
+              520,
+              521
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-27.md"
+          },
+          "2026-10-28": {
+            "pair_ids": [
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ],
+            "records": [
+              522,
+              523,
+              524,
+              525,
+              526,
+              527
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-28.md"
+          },
+          "2026-10-29": {
+            "pair_ids": [
+              20,
+              21,
+              22,
+              23,
+              24,
+              25
+            ],
+            "records": [
+              528,
+              529,
+              530,
+              531,
+              532,
+              533
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-29.md"
+          },
+          "2026-10-30": {
+            "pair_ids": [
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "records": [
+              534,
+              535,
+              536,
+              537,
+              538,
+              539
+            ],
+            "source": "elysion_observation/daily_runs/2026-10-30.md"
+          }
+        },
+        "resolved_execution_history": [
+          {
+            "as_of_jst": "2026-10-20",
+            "status": "resolved_by_independent_saved_history_readback",
+            "same_day_completed": false,
+            "attempted_pair_ids": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "generated_display_captured_records": [
+              474,
+              475,
+              476,
+              477,
+              478
+            ],
+            "captured_new_speeches": 20,
+            "independent_save_verification": "not_performed",
+            "incomplete_record": 479,
+            "incomplete_pair_id": 7,
+            "incomplete_record_status": "three_speeches_and_fourth_speaker_label_observed_finish_and_save_unknown",
+            "retry_generation": false,
+            "next_action": "Read current state and saved history for ID7 first; independently reread all six attempted pairs, then final world, characters and newspaper. Do not repeat generation or advance the rotation before verification.",
+            "confirmed_cursor_note": "Top-level as_of_jst, latest_record, next_record_candidate and cycle counts remain the Oct19 confirmed checkpoint; pending_execution must be resolved before using that cursor.",
+            "resolved_at_jst": "2026-10-21",
+            "saved_records": [
+              474,
+              475,
+              476,
+              477,
+              478,
+              479
+            ],
+            "saved_new_speeches": 24,
+            "original_interruption_preserved": true
+          }
+        ],
+        "cursor_reconciled_from": "conversation_status.md and daily_runs/2026-11-04.md; preceding cursor retained in historical_cursor_snapshots"
+      }
     }
   ],
-  "cursor_reconciled_from": "conversation_status.md and daily_runs/2026-11-04.md; preceding cursor retained in historical_cursor_snapshots"
+  "cursor_reconciled_from": "conversation_status.md and daily_runs/2026-11-05.md; recovered on 2026-12-31; prior cursor preserved; no new generation"
 }
